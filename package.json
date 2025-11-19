@@ -1,0 +1,14 @@
+{
+  "name": "bpmn-estudo",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "bpmn-js": "^18.8.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
